@@ -1,4 +1,4 @@
-name: team-read-scanning-ethical-hacker-part-1
+name: team-red-scanning-ethical-hacker-part-1
 
 hosts:
   - name: attacker
