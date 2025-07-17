@@ -6,7 +6,7 @@
 - name: chrony
   src: https://aegis.outsilo.com/aegis/ansible-roles/chrony.git
   scm: git
-  version: 1.0.1
+  version: v1.0.4
 
 
 - name: hosts-aliases
