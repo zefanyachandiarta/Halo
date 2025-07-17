@@ -55,7 +55,7 @@
       "commands_required": false
     },
     {
-      "title": "Looking for server\u2019s IP address",
+      "title": "Looking for server’s IP address",
       "level_type": "TRAINING_LEVEL",
       "order": 3,
       "estimated_duration": 5,
@@ -297,5 +297,6 @@
   "variant_sandboxes": false,
   "level": "fundamental",
   "label": "red-team",
-  "category": "Fundamentals Of Vulnerability Scanning"
+  "category": "Fundamentals Of Vulnerability Scanning",
+  "image_url": "training-team-red-scanning-ethical-hacker-part-1"
 }
